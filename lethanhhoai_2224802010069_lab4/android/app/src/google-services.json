@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "395322890790",
+    "project_id": "hoai-3d5c3",
+    "storage_bucket": "hoai-3d5c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:395322890790:android:878566bc79f661040664e7",
+        "android_client_info": {
+          "package_name": "com.example.lethanhhoai_2224802010069_lab4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYI8u-yJhKDyZY-WRNomFpEy7Ew7WUuHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
